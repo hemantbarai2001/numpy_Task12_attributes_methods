@@ -1,0 +1,1 @@
+# numpy_Task12_attributes_methods
